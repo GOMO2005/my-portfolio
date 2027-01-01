@@ -1,349 +1,160 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PBVSS | Portfolio 2026</title>
-    <meta name="description" content="Pelluri Siva Sagar - Computer Science student portfolio: projects, skills, contact.">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23050505'/><text x='16' y='23' font-size='15' text-anchor='middle' fill='%2300ffcc' font-family='monospace'>PB</text></svg>">
-
-    <!-- Google Fonts -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PBVSS | Portfolio 2026</title>
+    <meta name="description" content="Pelluri Siva Sagar - Computer Science student portfolio: projects, skills, contact.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23050505'/><text x='16' y='23' font-size='15' text-anchor='middle' fill='%2300ffcc' font-family='monospace'>PB</text></svg>">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="styles.css?v=1" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="styles.css?v=1"></noscript>
-
-    <!-- External CSS -->
-  <link rel="preload" as="image" href="image/avatar.webp" fetchpriority="high"></head>
-<body>
-
-    <div class="progress-container">
-        <div class="progress-bar" id="bar"></div>
-    </div>
-
-    <button class="nav-btn prev" aria-label="Previous page">&lsaquo;</button>
-    <button class="nav-btn next" aria-label="Next page">&rsaquo;</button>
-
-
-    <main class="portfolio-container" id="slider">
-
-        <!-- HOME -->
-        <section class="page" style="justify-content: center; align-items: center; text-align: center;">
-            <div class="wave-frame"></div>
-
-            <div>
-                <img src="image/avatar.webp" class="profile-img" width="150" height="150" alt="Avatar">
-
-                <p style="letter-spacing: 12px; color: var(--accent); font-size: 0.65rem; margin-bottom: 25px;">
-                    PORTFOLIO 2026
-                </p>
-
-                <h1>
-                    PELLURI<br>
-                    <span class="accent-text">SIVA SAGAR</span>
-                </h1>
-
-                <p style="margin-top: 25px; opacity: 0.5;">
-                    Computer Science Student & Technology Enthusiast
-                </p>
-            </div>
-        </section>
-
-        <!-- ABOUT -->
-        <section class="page">
-
-            <div class="wave-frame"></div>
-
-            <aside class="meta-panel">
-                <h2>ABOUT<br>PROFILE</h2>
-            </aside>
-
-            <div class="content-panel">
-
-                <img src="image/23ATA05376.webp" loading="lazy" decoding="async" width="314" height="209"
-                     class="about-photo"
-                     alt="Portrait of Pelluri Bala Venkata Siva Sagar">
-
-                <p style="font-size: 1.3rem; line-height: 1.7; color: #ddd;">
-                    I'm <span class="accent-text">Pelluri Bala Venkata Siva Sagar</span>,
-                    B.Tech student in Computer Science and Engineering, passionate about software development and building secure, innovative technology solutions.
-                </p>
-
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section class="page">
-
-            <div class="wave-frame"></div>
-
-            <aside class="meta-panel">
-                <h2>SELECTED<br>PROJECTS</h2>
-            </aside>
-
-            <div class="content-panel">
-
-                <div class="grid-container">
-
-                    <div class="card">
-                        <img src="image/facelogin.webp"
-                             class="card-img" loading="lazy" decoding="async" width="400" height="250"
-                             alt="FaceSecure">
-
-                        <div class="card-body">
-                            <h3>FaceSecure Login</h3>
-
-                            <p>
-                                Biometric authentication system using Python and OpenCV.
-                                Verifies identity via facial landmarks for secure web access.
-                            </p>
-
-                            <a aria-label="View FaceSecure Login project on GitHub" aria-label="View FaceSecure Login project on GitHub" href="https://github.com/GOMO2005/Web-Login-with-Facial-Recognition"
-                               class="card-link"
-                               target="_blank" rel="noopener">
-                               VIEW PROJECT
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <img src="image/webcompiler.webp"
-                             class="card-img" loading="lazy" decoding="async" width="400" height="250"
-                             alt="Code Compiler">
-
-                        <div class="card-body">
-                            <h3>Online Compiler</h3>
-
-                            <p>
-                                Cloud-based execution environment.
-                                Write and run code in real-time with a Python-powered backend.
-                            </p>
-
-                           <a aria-label="View Online Compiler project on GitHub" aria-label="View Online Compiler project on GitHub" href="https://github.com/GOMO2005/Web-Compiler-and-Interpreter"
-                               class="card-link"
-                               target="_blank" rel="noopener">
-                               VIEW PROJECT
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <img src="image/emailfilter.webp"
-                             class="card-img" loading="lazy" decoding="async" width="400" height="250"
-                             alt="Email Organizer">
-
-                        <div class="card-body">
-                            <h3>Smart Email Organizer</h3>
-
-                            <p>
-                                Automation script using Python's IMAP library to categorize
-                                and prioritize emails based on custom keywords.
-                            </p>
-
-                            <a aria-label="View Smart Email Organizer project on GitHub" aria-label="View Smart Email Organizer project on GitHub" href="https://github.com/GOMO2005/Email-Filter-and-Sorter"
-                               class="card-link"
-                               target="_blank" rel="noopener">
-                               VIEW PROJECT
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <img src="image/drivepass.webp"
-                             class="card-img" loading="lazy" decoding="async" width="400" height="250"
-                             alt="PassDrive">
-
-                        <div class="card-body">
-                            <h3>PassDrive</h3>
-
-                            <p>
-                                Hardware-based encrypted storage for credentials.
-                                Features auto-injection of passwords using Python automation.
-                            </p>
-
-                            <a aria-label="View PassDrive project on GitHub" aria-label="View PassDrive project on GitHub" href="https://github.com/GOMO2005/Pass-Drive"
-                               class="card-link"
-                               target="_blank" rel="noopener">
-                               VIEW PROJECT
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <img src="image/autolog.webp"
-                             class="card-img" loading="lazy" decoding="async" width="400" height="250"
-                             alt="AutoReg">
-
-                        <div class="card-body">
-                            <h3>AutoReg Bot</h3>
-
-                            <p>
-                                Selenium-based automation tool for mass registration
-                                and form-filling tasks on complex web architectures.
-                            </p>
-
-                            <a aria-label="View AutoReg Bot project on GitHub" aria-label="View AutoReg Bot project on GitHub" href="https://github.com/GOMO2005/Automatic-Registration-and-Login-Bot"
-                               class="card-link"
-                               target="_blank" rel="noopener">
-                               VIEW PROJECT
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <img src="image/portfolio.webp"
-                             class="card-img" loading="lazy" decoding="async" width="400" height="250"
-                             alt="Portfolio">
-
-                        <div class="card-body">
-                            <h3>Interactive Portfolio</h3>
-
-                            <p>
-                                This very site. Built with high-performance CSS transitions
-                                and ReactJS for a seamless horizontal UX.
-                            </p>
-
-                            <a aria-label="View Interactive Portfolio project on GitHub" aria-label="View Interactive Portfolio project on GitHub" href="https://github.com/GOMO2005/my-portfolio" class="card-link" target="_blank" rel="noopener">
-                                VIEW PROJECT
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <img src="image/chat.webp"
-                             class="card-img" loading="lazy" decoding="async" width="400" height="250"
-                             alt="ChatSpace">
-
-                        <div class="card-body">
-                            <h3>ChatSpace App</h3>
-
-                            <p>
-                                Full-stack messaging platform utilizing WebSockets
-                                for sub-millisecond latency and real-time status updates.
-                            </p>
-
-                            <a aria-label="View ChatSpace App project on GitHub" aria-label="View ChatSpace App project on GitHub" href="https://github.com/GOMO2005/Real-Time-Chat-Application"
-                               class="card-link"
-                               target="_blank" rel="noopener">
-                               VIEW PROJECT
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section class="page">
-
-            <div class="wave-frame"></div>
-
-            <aside class="meta-panel">
-                <h2>SKILLS &<br>EXPERTISE</h2>
-            </aside>
-
-            <div class="content-panel">
-
-                <div class="skills-grid">
-
-                    <div class="skill-category">
-                        <h3>PROGRAMMING</h3>
-
-                        <div class="skill-list">
-                            <div class="skill-tag">Python</div>
-                            <div class="skill-tag">JavaScript</div>
-                            <div class="skill-tag">C Language</div>
-                            <div class="skill-tag">HTML5 / CSS3</div>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>FRAMEWORKS</h3>
-
-                        <div class="skill-list">
-                            <div class="skill-tag">Flask</div>
-                            <div class="skill-tag">FastAPI</div>
-                            <div class="skill-tag">Pytest</div>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>INFRASTRUCTURE</h3>
-
-                        <div class="skill-list">
-                            <div class="skill-tag">MySQL</div>
-                            <div class="skill-tag">MongoDB</div>
-                            <div class="skill-tag">Git / GitHub</div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="page">
-
-            <div class="wave-frame"></div>
-
-            <aside class="meta-panel">
-                <h2>GET IN<br>TOUCH</h2>
-            </aside>
-
-            <div class="content-panel">
-
-                <form id="contactForm" style="max-width: 600px;">
-
-                    <div style="margin-bottom: 25px;">
-                        <input type="text"
-                               placeholder="Name"
-                               required
-                               style="width: 100%; background: none; border: none; border-bottom: 1px solid #333; padding: 15px 0; color: white; outline: none;">
-                    </div>
-
-                    <div style="margin-bottom: 25px;">
-                        <input type="email"
-                               placeholder="Email"
-                               required
-                               style="width: 100%; background: none; border: none; border-bottom: 1px solid #333; padding: 15px 0; color: white; outline: none;">
-                    </div>
-
-                    <div style="margin-bottom: 35px;">
-                        <textarea rows="4"
-                                  placeholder="Message"
-                                  required
-                                  style="width: 100%; background: none; border: none; border-bottom: 1px solid #333; padding: 15px 0; color: white; outline: none;"></textarea>
-                    </div>
-
-                    <button type="submit"
-                            style="background: var(--accent); color: black; border: none; padding: 18px 40px; font-family: 'Syncopate', sans-serif; cursor: pointer; width: 100%;">
-                        SEND
-                    </button>
-
-                    <p id="status"
-                       style="margin-top: 20px; color: var(--accent); display: none;">&#10003; Sent Successfully!</p>
-
-                </form>
-
-            </div>
-        </section>
-
+<noscript><link rel="stylesheet" href="styles.css?v=1"></noscript>
+
+    <!-- External CSS -->
+  <link rel="preload" as="image" href="image/avatar.webp" fetchpriority="high"></head>
+<body>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+    </div>
+
+    <button class="nav-btn prev" aria-label="Previous page">&lsaquo;</button>
+    <button class="nav-btn next" aria-label="Next page">&rsaquo;</button>
+
+
+    <main class="portfolio-container" id="slider">
+
+        <!-- HOME -->
+        <section class="page" style="justify-content: center; align-items: center; text-align: center;">
+            <div class="wave-frame"></div>
+
+            <div>
+                <img src="image/avatar.webp" class="profile-img" width="150" height="150" alt="Avatar">
+
+                <p style="letter-spacing: 12px; color: var(--accent); font-size: 0.65rem; margin-bottom: 25px;">
+                    PORTFOLIO 2026
+                </p>
+
+                <h1>
+                    PELLURI<br>
+                    <span class="accent-text">SIVA SAGAR</span>
+                </h1>
+
+                <p style="margin-top: 25px; opacity: 0.5;">
+                    Computer Science Student & Technology Enthusiast
+                </p>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="page">
+
+            <div class="wave-frame"></div>
+
+            <aside class="meta-panel">
+                <h2>ABOUT<br>PROFILE</h2>
+            </aside>
+
+            <div class="content-panel">
+
+                <img src="image/23ATA05376.webp" loading="lazy" decoding="async" width="314" height="209"
+                     class="about-photo"
+                     alt="Portrait of Pelluri Bala Venkata Siva Sagar">
+
+                <p style="font-size: 1.3rem; line-height: 1.7; color: #ddd;">
+                    I'm <span class="accent-text">Pelluri Bala Venkata Siva Sagar</span>,
+                    B.Tech student in Computer Science and Engineering, passionate about software development and building secure, innovative technology solutions.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="page">
+
+            <div class="wave-frame"></div>
+
+            <aside class="meta-panel">
+                <h2>SELECTED<br>PROJECTS</h2>
+            </aside>
+
+            <div class="content-panel">
+
+                <div class="grid-container"><div class="card"><img src="https://media2.dev.to/dynamic/image/width%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto/https%3A/dev-to-uploads.s3.amazonaws.com/uploads/articles/swk78ori7at9h21rpzjw.png" class="card-img" alt="Real-time chat application interface" loading="lazy" decoding="async" width="800" height="500"><div class="card-body"><h3>Real-Time Chat Application</h3><p>Technologies: Python, Flask, Socket.IO, PostgreSQL, Redis, Git, Docker.</p><p>Developed a real-time messaging application supporting private and group communication using Flask and Socket.IO.</p><p>Integrated PostgreSQL for persistent storage and Redis for real-time communication infrastructure.</p><p>Worked with application configuration and backend components to support reliable application execution.</p><p>Explored containerization and deployment workflows for managing application dependencies and runtime environments.</p><a class="card-link" href="https://github.com/GOMO2005/Real-Time-Chat-Application" target="_blank" rel="noopener">VIEW PROJECT</a></div></div><div class="card"><img src="https://cdn.prod.website-files.com/625eb292f5b2be0c695a2fce/68773772c27fbabf2ee39ac6_13059387_OS_2-10-p-3200.jpg" class="card-img" alt="E-commerce online shopping storefront" loading="lazy" decoding="async" width="800" height="500"><div class="card-body"><h3>E-Commerce Platform</h3><p>Technologies: Python, Flask, SQLAlchemy, SQLite, Git.</p><p>Developed a database-driven e-commerce application using Python and Flask.</p><p>Implemented product browsing, shopping cart management, and order-related workflows.</p><p>Integrated SQLAlchemy and SQLite for database operations and persistent data management.</p><p>Organized application components to support maintainability, debugging, and deployment preparation.</p><a class="card-link" href="https://github.com/GOMO2005/ecommerce" target="_blank" rel="noopener">VIEW PROJECT</a></div></div><div class="card"><img src="https://www.eatpos.co.uk/_astro/chef-kds-cooking.CUZjcC60.png" class="card-img" alt="Restaurant kitchen operations management" loading="lazy" decoding="async" width="800" height="500"><div class="card-body"><h3>Restaurant Operations Management System</h3><p>Technologies: Java 21, Spring Boot, Maven, MySQL, Docker, Docker Compose, Kubernetes.</p><p>Developed a backend application using Java 21 and Spring Boot for restaurant operations management.</p><p>Integrated MySQL for relational database management and Maven for build and dependency management.</p><p>Configured Docker containerization to package application components and their runtime dependencies.</p><p>Used Docker Compose to manage application services and their execution environment.</p><p>Prepared Kubernetes deployment configurations to explore container orchestration and application lifecycle management.</p><a class="card-link" href="https://github.com/GOMO2005/restaurant-ops" target="_blank" rel="noopener">VIEW PROJECT</a></div></div></div>
+        </section>
+
+       </div>
+
+         <!-- SKILLS -->
+        <section class="page">
+
+            <div class="wave-frame"></div>
+
+            <aside class="meta-panel">
+                <h2>SKILLS &<br>EXPERTISE</h2>
+            </aside>
+
+            <div class="content-panel">
+
+                <div class="skills-grid"><div class="skill-category"><h3>PROGRAMMING & SCRIPTING</h3><div class="skill-list"><div class="skill-tag">Python</div><div class="skill-tag">Bash Scripting</div><div class="skill-tag">C</div><div class="skill-tag">Java</div><div class="skill-tag">SQL</div></div></div><div class="skill-category"><h3>DEVOPS & CONTAINERIZATION</h3><div class="skill-list"><div class="skill-tag">Docker</div><div class="skill-tag">Docker Compose</div><div class="skill-tag">Kubernetes</div><div class="skill-tag">Containerization</div><div class="skill-tag">Container Orchestration</div></div></div><div class="skill-category"><h3>VERSION CONTROL & BUILD TOOLS</h3><div class="skill-list"><div class="skill-tag">Git</div><div class="skill-tag">GitHub</div><div class="skill-tag">Maven</div></div></div><div class="skill-category"><h3>OPERATING SYSTEMS & NETWORKING</h3><div class="skill-list"><div class="skill-tag">Linux Fundamentals</div><div class="skill-tag">Operating Systems</div><div class="skill-tag">Computer Networks</div><div class="skill-tag">TCP/IP</div><div class="skill-tag">Networking Fundamentals</div><div class="skill-tag">Process Management</div></div></div><div class="skill-category"><h3>CI/CD & AUTOMATION</h3><div class="skill-list"><div class="skill-tag">CI/CD Fundamentals</div><div class="skill-tag">Build Automation</div><div class="skill-tag">Deployment Automation</div><div class="skill-tag">Bash Automation</div><div class="skill-tag">Git-Based Workflows</div></div></div><div class="skill-category"><h3>BACKEND & DATABASES</h3><div class="skill-list"><div class="skill-tag">Python Flask</div><div class="skill-tag">Java Spring Boot</div><div class="skill-tag">REST APIs</div><div class="skill-tag">Socket.IO</div><div class="skill-tag">MySQL</div><div class="skill-tag">PostgreSQL</div><div class="skill-tag">MongoDB</div><div class="skill-tag">Redis</div><div class="skill-tag">SQLite</div></div></div><div class="skill-category"><h3>SOFTWARE ENGINEERING</h3><div class="skill-list"><div class="skill-tag">Debugging</div><div class="skill-tag">Application Testing</div><div class="skill-tag">Database Integration</div><div class="skill-tag">Application Configuration</div><div class="skill-tag">Problem Solving</div></div></div></div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="page">
+
+            <div class="wave-frame"></div>
+
+            <aside class="meta-panel">
+                <h2>GET IN<br>TOUCH</h2>
+            </aside>
+
+            <div class="content-panel">
+
+                <form id="contactForm" style="max-width: 600px;">
+
+                    <div style="margin-bottom: 25px;">
+                        <input type="text"
+                               placeholder="Name"
+                               required
+                               style="width: 100%; background: none; border: none; border-bottom: 1px solid #333; padding: 15px 0; color: white; outline: none;">
+                    </div>
+
+                    <div style="margin-bottom: 25px;">
+                        <input type="email"
+                               placeholder="Email"
+                               required
+                               style="width: 100%; background: none; border: none; border-bottom: 1px solid #333; padding: 15px 0; color: white; outline: none;">
+                    </div>
+
+                    <div style="margin-bottom: 35px;">
+                        <textarea rows="4"
+                                  placeholder="Message"
+                                  required
+                                  style="width: 100%; background: none; border: none; border-bottom: 1px solid #333; padding: 15px 0; color: white; outline: none;"></textarea>
+                    </div>
+
+                    <button type="submit"
+                            style="background: var(--accent); color: black; border: none; padding: 18px 40px; font-family: 'Syncopate', sans-serif; cursor: pointer; width: 100%;">
+                        SEND
+                    </button>
+
+                    <p id="status"
+                       style="margin-top: 20px; color: var(--accent); display: none;">&#10003; Sent Successfully!</p>
+
+                </form>
+
+            </div>
+        </section>
+
     </main>
 
-    <!-- External JS -->
-    <script src="script.js?v=1" defer></script>
-
-</body>
-</html>
-
-
-
-
-
-
-
-
-
+    <!-- External JS -->
+    <script src="script.js?v=1" defer></script>
 
+</body>
+</html>
